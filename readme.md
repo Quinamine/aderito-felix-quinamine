@@ -40,7 +40,7 @@ Em 2018, por curiosidade, pesquisou sobre Programação de computadores e após 
 
 ### Outras habilidades
 * Lógica de Programação
-* Fluência na digitação (50 WPM)
+* Fluência na digitação (50 PPM)
 
 ### Projectos
 * [Totalizador de Resumo Mensal de Notificação de TB e TB/HIV](https://quinamine.github.io/totalizador-de-resumo-mensal-de-notificacao-de-tb-e-tb-hiv/index.html)
